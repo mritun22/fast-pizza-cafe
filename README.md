@@ -1,6 +1,7 @@
 # Fast Pizza Cafe
 
-<img width="1920" height="1019" alt="Screenshot (138)" src="https://github.com/user-attachments/assets/0a0a4ec7-6df7-47ef-b838-5f0c2a2c67d9" />  
+<img width="1920" height="1019" alt="Screenshot (138)" src="https://github.com/user-attachments/assets/0a0a4ec7-6df7-47ef-b838-5f0c2a2c67d9" />
+<br />
 
 **Project live at: <a href="https://fast-pizza-cafe.netlify.app/" target="_blank" rel="noopener noreferrer">https://fast-pizza-cafe.netlify.app/</a>**
 
@@ -99,4 +100,4 @@ Each route is mapped to its page component with different `loader`s and `action`
   - `loader` = `orderLoader`
   - `action` = `updateOrderPriorityAction`
 
-For any error occuring in any route, it's rendered with `Error` component
+For any error occuring in any route, it's rendered with `Error` component.
