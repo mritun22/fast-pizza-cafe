@@ -1,6 +1,6 @@
 # Fast Pizza Cafe
 
-<img width="1920" height="1019" alt="Screenshot (138)" src="https://github.com/user-attachments/assets/0a0a4ec7-6df7-47ef-b838-5f0c2a2c67d9" />
+<img width="1920" height="1019" alt="Screenshot (138)" src="https://github.com/user-attachments/assets/0a0a4ec7-6df7-47ef-b838-5f0c2a2c67d9" />  
 
 **Project live at: <a href="https://fast-pizza-cafe.netlify.app/" target="_blank" rel="noopener noreferrer">https://fast-pizza-cafe.netlify.app/</a>**
 
