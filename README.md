@@ -1,13 +1,13 @@
 # Fast Pizza Cafe
 
-SS
+<img width="1920" height="1019" alt="Screenshot (138)" src="https://github.com/user-attachments/assets/0a0a4ec7-6df7-47ef-b838-5f0c2a2c67d9" />
 
 **Project live at: <a href="https://fast-pizza-cafe.netlify.app/" target="_blank" rel="noopener noreferrer">https://fast-pizza-cafe.netlify.app/</a>**
 
 
 ## Project Overview
 
-It's a simple React-based application for ordering pizzas from a menu. Here, a user can
+It's a simple React-based frontend application for ordering pizzas from a menu. Here, a user can
 - Add items, update items quantity in the cart or clear the cart altogether
 - Provide details like name, phone no, address before placing their order
 - Manually enter their address or use geolocation to provide accurate location
@@ -55,11 +55,11 @@ Contains commonly used barebones component like the whole `AppLayout`, `Header`,
 
 [menu](src/features/menu): Implements the menu feature of the app
 - `Menu` is the page component which contains `MenuItem` displaying each item in a list.
-- It uses `menuLoader` passed as `loader` to the router for loading menu data when a user navigates to the menu section, `/menu`. In case, there's some error while loading menu data, it is rendered using `Error` component.
+- It uses `menuLoader` passed as `loader` to the router for loading menu data when a user navigates to the menu route, `/menu`. In case, there's some error while loading menu data, it is rendered using `Error` component.
 
 [order](src/features/order): Implements the order feature of the app
 - `CreateOrder` is the form where user enter his/her details like name, phone no and address. It also gives an option to prioritize the order. The user data is submitted via an `createOrderAction` action. Upon submission, it clears the cart and redirects the user to `/order/:orderID` page.
-- `Order` is the page component displayed at `/order/:orderID` route. Using `orderLoader`, it gets the order details like order ID, status, pricing, etc and then it renders each `OrderItem`. Also, using `fetcher`, menu data is loaded so to get the ingredients list for each item.
+- `Order` is the page component displayed at `/order/:orderID` route. Using `orderLoader`, it gets the order details like order ID, status, pricing, etc. and then it renders each `OrderItem`. Also, using `fetcher`, menu data is loaded so to get the ingredients list for each item.
 - With `updateOrderPriorityAction` passed as `action` to the router, the given order can be prioritized in case it's not.
 - `SearchOrder` is a form displayed on the `Header` section of the app which can be used to search for a specific order with its given ID.
 
@@ -88,4 +88,15 @@ Has general purpose helper functions like for formatting currency, date and calc
 Implements the globally centralized store which encapsulates the `user` and `cart` state slices. The store is provided to the whole app using  `<Provider />` component of `react-redux` within **main** file.
 
 ### Routing
-Each route is mapped to its page component with 
+Each route is mapped to its page component with different `loader`s and `action`s at different routes as required.
+- `"/"` <---> `Home`
+- `"/menu"` <---> `Menu`
+  - `loader` = `menuLoader`
+- `"/cart"` <---> `Cart`
+- `"/order/new` <---> `CreateOrder`
+  - `action` = `createOrderAction`
+- `"/order/:orderID"` <---> `Order`
+  - `loader` = `orderLoader`
+  - `action` = `updateOrderPriorityAction`
+
+For any error occuring in any route, it's rendered with `Error` component
