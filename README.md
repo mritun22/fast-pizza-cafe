@@ -15,7 +15,7 @@ It's a simple React-based frontend application for ordering pizzas from a menu. 
 - Prioritize their order before or after placing the order
 - Get the order status by searching it using the given ID.
 
-**Kindly note the following:**
+**Note the following:**
 1. The app is intended for placing orders and showing their status. No user is created separately.
 2. Different APIs available online are used for retrieving the menu, managing orders and for performing reverse geocoding.
 
